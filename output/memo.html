@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Which first-half hitting stats to trust at the deadline</title>
+<style>
+@page { size: Letter; margin: .5in .72in }
+body { font: 9.6pt/1.36 "Segoe UI", Arial, sans-serif; color: #191919; margin: 0 }
+h1 { font-size: 17pt; line-height: 1.15; margin: 0 0 5pt }
+h2 { font-size: 11.5pt; margin: 9pt 0 2pt; break-after: avoid }
+p { margin: 0 0 5pt } .lead { font-size: 10.4pt }
+figure { margin: 8pt 0 6pt; break-inside: avoid } figure img { width: 100% }
+.cap { font-weight: 600; margin: 0 0 3pt } .note { color: #666666; font-size: 8.6pt; line-height: 1.35 }
+table { border-collapse: collapse; width: 100%; font-size: 8.9pt; margin: 2pt 0 4pt; font-variant-numeric: tabular-nums; break-inside: avoid }
+th { text-align: right; font-weight: 600; color: #666666; border-bottom: 1px solid #999; padding: 2pt 6pt; vertical-align: bottom }
+td { text-align: right; padding: 1.2pt 6pt; border-bottom: 1px solid #e6e6e6 }
+th:first-child, td:first-child { text-align: left; padding-left: 0 }
+.sub td { color: #666666; font-weight: 600; padding-top: 4pt }
+ol { margin: 0 0 6pt; padding-left: 16pt } li { margin-bottom: 3pt } a { color: #191919 }
+</style>
+<h1>At the trade deadline, trust expected wOBA over wOBA, and don't trust either too much</h1>
+<p class="lead">wOBA measures a hitter's overall results. Expected wOBA swaps the result of each ball in play for what that quality of contact usually produces. In all 11 seasons I checked, a hitter's first-half expected wOBA predicted his second-half wOBA better than his first-half wOBA did. Adding wOBA, strikeout rate and walk rate gave no gain I could measure. The edge was smaller in 2026, the season I held back as a test.</p>
+
+<h2>Does the 2018 finding still hold?</h2>
+<p>Yes. Alex Chamberlain's <a href="https://fantasy.fangraphs.com/the-in-season-predictiveness-of-xwoba">2018 FanGraphs study</a> covered 2015 to 2017 and found that first-half expected wOBA had a .41 correlation with second-half wOBA, against .33 for wOBA itself. My rebuild of those seasons gives .42 and .34, from 500 hitter-seasons to his 499. From 2018 to 2025 the figures are .47 and .37.</p>
+<figure><p class="cap">Expected wOBA was the better predictor every season, but 2026 was its weakest</p><img src="chart.svg" alt="Correlation of first-half wOBA and expected wOBA with second-half wOBA, by season, 2015 to 2026">
+<p class="note">Hitters with 200+ plate appearances both through June 30 and from July 1. A correlation of 0 means no relationship and 1 means a perfect one.</p></figure>
+
+<h2>Does combining stats do better?</h2>
+<p>No. I built each forecast on 2015 to 2025 and fixed it before scoring 2026. "Typical miss" is how far the forecast landed from the hitter's real second-half wOBA, in points (10 points is .010).</p>
+<table><tr><th>First-half stat used</th><th>Correlation,<br>2015–2025</th><th>Typical miss,<br>2015–2025</th><th>Correlation,<br>2026 test</th><th>Typical miss,<br>2026 test</th></tr><tr><td>Expected wOBA</td><td>.45</td><td>37.7</td><td>.29</td><td>39.1</td></tr><tr><td>wOBA</td><td>.36</td><td>39.6</td><td>.23</td><td>39.2</td></tr><tr><td>Walk rate</td><td>.28</td><td>40.4</td><td>.19</td><td>39.7</td></tr><tr><td>Strikeout rate</td><td>.00</td><td>42.1</td><td>.11</td><td>40.2</td></tr><tr><td>Expected wOBA + walks + strikeouts</td><td></td><td>37.8</td><td></td><td>39.0</td></tr><tr><td>All four together</td><td></td><td>37.8</td><td></td><td>39.1</td></tr><tr><td>No stats: guess league average</td><td></td><td>42.1</td><td></td><td>40.2</td></tr></table>
+<p class="note">Typical miss is root mean squared error. For 2015–2025, each season was forecast by a model built without it.</p>
+<p>Walk rate carries some signal, but expected wOBA already counts walks. Strikeout rate alone says almost nothing about second-half wOBA, probably because many high-strikeout hitters also hit for power.</p>
+<p>The 2026 test points the same way with less force. Expected wOBA had the higher correlation (.29 to .23), but its typical miss was almost the same as wOBA's, and 160 hitters are too few to rule out a tie. One season can't show whether that is bad luck or a real change.</p>
+
+<h2 style='break-before: page; margin-top: 0'>Hitters whose first half looked misleading</h2>
+<p>These are the five largest gaps in each direction in 2026, picked from first-half numbers only, so the misses are here too.</p>
+<table><tr><th>2026 hitter</th><th>First-half<br>wOBA</th><th>First-half<br>expected wOBA</th><th>Second-half<br>wOBA</th><th>Closer<br>forecast</th></tr><tr class='sub'><td colspan='5'>Looked better than the contact</td></tr><tr><td>Zack Gelof</td><td>.360</td><td>.297</td><td>.327</td><td>Expected wOBA</td></tr><tr><td>Ernie Clement</td><td>.329</td><td>.273</td><td>.234</td><td>Expected wOBA</td></tr><tr><td>Luis Arraez</td><td>.359</td><td>.306</td><td>.301</td><td>Expected wOBA</td></tr><tr><td>TJ Rumfield</td><td>.375</td><td>.325</td><td>.370</td><td>wOBA</td></tr><tr><td>Jake McCarthy</td><td>.354</td><td>.305</td><td>.344</td><td>wOBA</td></tr><tr class='sub'><td colspan='5'>Looked worse than the contact</td></tr><tr><td>Brandon Nimmo</td><td>.330</td><td>.383</td><td>.307</td><td>wOBA</td></tr><tr><td>Corey Seager</td><td>.292</td><td>.336</td><td>.345</td><td>Expected wOBA</td></tr><tr><td>J.T. Realmuto</td><td>.275</td><td>.317</td><td>.274</td><td>wOBA</td></tr><tr><td>Marcus Semien</td><td>.271</td><td>.314</td><td>.283</td><td>wOBA</td></tr><tr><td>Yordan Alvarez</td><td>.435</td><td>.476</td><td>.417</td><td>Expected wOBA</td></tr></table>
+<p><b>Ernie Clement</b> is the clearest warning. His .329 looked about average, his contact said .273, and he hit .234. <b>Luis Arraez</b> beat his expected wOBA by more than 20 points in the first half of 2022, 2023, 2025 and 2026, and the surplus was gone in the second half each time. <b>Corey Seager</b> is the reverse: he trailed his by 40 or more in 2022, 2024, 2025 and 2026, and hit better in the second half all four times.</p>
+<p><b>TJ Rumfield</b> and <b>Brandon Nimmo</b> show the limits. Rumfield kept hitting (.370) and Nimmo got worse (.307) when the contact numbers said otherwise. Across these ten, the two forecasts split 5–5.</p>
+<p>The longer record is stronger. From 2015 to 2025, 211 hitters beat their expected wOBA by 30 points or more in the first half. They averaged .366, then .330, and 173 of them declined. Another 157 trailed by 30 or more; they went from .310 to .347, and 127 improved. In 2026, 15 of 18 in the first group declined, but only 8 of 18 in the second improved.</p>
+
+<h2>What I'd tell a general manager</h2>
+<ol>
+<li><b>Price hitters on expected wOBA, and count on half the edge.</b> If a hitter's first-half expected wOBA is 40 points above average, expect his second-half wOBA to be about 20 above.</li>
+<li><b>Treat a 30-point gap as a reason to negotiate.</b> Don't pay full price for a hitter whose results are well ahead of his contact. Ask about the ones whose results are well behind, knowing that fewer than half of them improved in 2026.</li>
+<li><b>Look at last season too.</b> It helped where the other first-half stats didn't. Weighting last year's expected wOBA equally with this year's first half cut the typical miss from 37.9 to 36.9 points in the older seasons. The 2026 gain was smaller (39.7 to 39.5) and could be chance.</li>
+<li><b>Use this to break ties, not to make the case.</b> The typical miss is close to 40 points, not much better than guessing league average for everyone. Even a perfect read of talent would reach a correlation of only about .66, because half a season holds that much luck.</li>
+</ol>
+
+<h2>What this can't tell you</h2>
+<p>Only hitters who kept their jobs for 200 plate appearances in each half are counted, so injuries and benchings are missing. Expected wOBA ignores speed on most batted balls and ignores the ballpark. I split at June 30 to match the study; splitting at the July 31 deadline (150+ plate appearances) gives the same order, .43 to .37. I thought to test last season's numbers only after seeing the older data, though before scoring 2026.</p>
+<p class="note">Data: MLB Statcast pitch-level records, pulled with pybaseball; 2020 left out. 1,615 hitter-seasons for building, 160 for testing. Study: Alex Chamberlain, "The In-Season Predictiveness of xwOBA," RotoGraphs, FanGraphs, September 5, 2018.</p>
+</html>
